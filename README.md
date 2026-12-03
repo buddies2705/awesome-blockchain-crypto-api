@@ -696,6 +696,7 @@ For hobbyists, side-projects, and indie hackers who want to avoid signups.
 | 🆓 **Bitquery free tier** | Cross-chain GraphQL | 🟢 Live | [bitquery.io](https://bitquery.io) |
 | 🆓 **CoinPaprika** | Free market data | 🟢 Live | [coinpaprika.com](https://api.coinpaprika.com) |
 | 🆓 **CoinLore** | Free price data | 🟢 Live | [coinlore.com](https://www.coinlore.com/cryptocurrency-data-api) |
+| 🆓 **Melega Space public read API** | Project metadata and discovery catalogue; attribution required, non-commercial fair use | 🟡 Beta | [API catalogue](https://melega.space/api/public/platform/catalogue) |
 | 🆓 **Mempool.space** | Bitcoin mempool | 🟢 Live | [mempool.space](https://mempool.space) |
 | 🆓 **Blockchain.com** | Bitcoin data | 🟢 Live | [blockchain.com](https://www.blockchain.com/api) |
 | 🆓 **Solana RPC (public)** | Solana | 🟢 Live | [docs.solana.com](https://docs.solana.com) |
