@@ -146,6 +146,7 @@ The "data warehouse" layer — query indexed blockchain data across many chains 
 | **Pinax** | Multichain | The Graph-backed substreams | 🟢 Live | [pinax.network](https://pinax.network) |
 | **Allium** | Multichain | Enterprise-grade structured blockchain data | 🟢 Live | [allium.so](https://allium.so) |
 | **Footprint Analytics** | Multichain | Unified chain data + dashboards | 🟢 Live | [footprint.network](https://www.footprint.network) |
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`) and MIT MCP server (`https://github.com/IMBAwallet/agent-mcp`) providing KYT address risk-screening (`tron_usdt`, `eth`, `btc`) alongside Ed25519 prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards (zero crypto withdrawals).
 
 ---
 
