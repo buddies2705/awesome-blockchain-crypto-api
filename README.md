@@ -238,6 +238,7 @@ For Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, Avalanche, and other EVM c
 | **OpenNode** | Lightning | Bitcoin + Lightning payments API | 🟢 Live | [opennode.com](https://www.opennode.com) |
 | **Bitkern API** | Bitcoin | Bitcoin tx data | 🟢 Live | [bitkern.com](https://bitkern.com) |
 | **Bitcoin Core RPC** | Bitcoin | Run-your-own RPC | 🟢 Live | [bitcoincore.org](https://bitcoincore.org) |
+| **Bitcoin Halving API** | Bitcoin | Free halving era, block subsidy and issuance math at any height | 🟢 Live | [why21million.com/halving-api](https://why21million.com/halving-api/) |
 
 ---
 
