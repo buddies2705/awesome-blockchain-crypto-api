@@ -190,6 +190,7 @@ For Solana builders — DAS (Digital Asset Standard), SPL tokens, NFTs, DEX trad
 | **Shyft** | Solana APIs + RPC + Webhooks | 🟢 Live | [shyft.to](https://shyft.to) |
 | **Birdeye** | Solana + multi-chain pricing API | 🟢 Live | [birdeye.so](https://birdeye.so) |
 | **Solana Tracker** | Solana memecoin data + APIs | 🟢 Live | [solanatracker.io](https://www.solanatracker.io) |
+| **Memecoin API** | Pump.fun launches, bonding curve, holders, safety scores, wallet PnL, live WebSocket | 🟢 Live | [memecoinapi.com](https://memecoinapi.com) |
 | **Jupiter API** | DEX aggregator, swap routing | 🟢 Live | [jup.ag](https://jup.ag) |
 | **Jupiter Price API** | Solana token prices | 🟢 Live | [station.jup.ag](https://station.jup.ag) |
 | **Pyth Network (Solana)** | High-frequency oracle prices | 🟢 Live | [pyth.network](https://pyth.network) |
