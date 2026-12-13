@@ -175,6 +175,7 @@ Raw JSON-RPC + Web3-RPC endpoints for sending transactions, querying state, and 
 | **Lava Network** | EVM + Solana | Decentralized RPC marketplace | 🟢 Live | [lavanet.xyz](https://www.lavanet.xyz) |
 | **Glif** | Filecoin | Filecoin RPC + APIs | 🟢 Live | [glif.io](https://www.glif.io) |
 | **Solana Foundation Public RPC** | Solana | Free, rate-limited | 🟢 Live | [docs.solana.com](https://docs.solana.com) |
+| **Holosol** | 14 (Solana + 13 EVM) | Zero-signup x402 v2 pay-per-call RPC/WSS/gRPC, Zero-SDK `/x402/claim` plain URLs, 100x+ limits, hosted MCP | 🟢 Live | [holosol.xyz](https://holosol.xyz) |
 
 ---
 
